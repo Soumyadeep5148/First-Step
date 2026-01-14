@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        .form-container {
+            width: 350px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            margin-top: 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+<div class="form-container">
+    <h2>Student Registration</h2>
+    <form>
+        <!-- Name -->
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name"
+               pattern="[A-Za-z ]{3,}"
+               title="Name should contain only letters and spaces (min 3 characters)"
+               required>
+        <!-- Email -->
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+        <!-- Age -->
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age"
+               min="16" max="60"
+               required>
+        <!-- Submit -->
+        <button type="submit">Register</button>
+    </form>
+</div>
+</body>
+</html>
